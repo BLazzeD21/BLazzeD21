@@ -6,6 +6,8 @@ import { drawing, escape, icon, motion, readPortrait, rule, square, wrap } from 
 const config = JSON.parse(await readFile(new URL('./config.json', import.meta.url), 'utf8'));
 const { copy } = config;
 const data = await activity(config.username);
+const [commits, ...otherMetrics] = copy.metrics.map((label, index) => ({ label, value: data.stats.values[index] }));
+const statsMetrics = [...otherMetrics, commits];
 const portrait = await readPortrait(config.portrait);
 const glyphs = Object.fromEntries([
   'A E H H V H H H', 'B U H H U H H U', 'C F G G G G G F', 'D U H H H H H U',
@@ -33,7 +35,7 @@ const rows = [
   [{ id: 'about', width: 100, alt: config.about.map(item => `${item.date} ${item.message}`).join('. ') }],
   [{ id: 'stack', width: 100, alt: `${copy.stack}: ${config.stack.map(([name]) => name).join(', ')}` }],
   [
-    { id: 'stats', width: 49, alt: sampleTitle(`${copy.stats}: ${copy.metrics.map((label, index) => `${label} ${fmt(data.stats.values[index])}`).join(', ')}`, data.stats.sample) },
+    { id: 'stats', width: 49, alt: sampleTitle(`${copy.stats}: ${statsMetrics.map(({ label, value }) => `${label} ${fmt(value)}`).join(', ')}`, data.stats.sample) },
     { id: 'languages', width: 49, alt: sampleTitle(`${copy.languages}: ${languageShares(data.languages.values, copy.other).map(({ name, share }) => `${name} ${share}%`).join(', ') || copy.noLanguages}`, data.languages.sample) }
   ],
   [{ id: 'streak', width: 100, alt: sampleTitle(`${copy.streak}. ${fmt(data.calendar.total)} contributions, current streak ${timeline(data.calendar.days).current.length} days, longest streak ${timeline(data.calendar.days).longest.length} days.`, data.calendar.sample) }],
@@ -145,17 +147,16 @@ function renderTheme(themeName, theme) {
   }));
 
   draw('stats', 630, 400, ({ sample, heading, text }) => {
-    const { values } = data.stats;
-    const peak = Math.log1p(Math.max(1, ...values.filter(Number.isInteger)));
+    const peak = Math.log1p(Math.max(1, ...statsMetrics.map(({ value }) => value).filter(Number.isInteger)));
     const baseline = 319;
-    const columns = values.map((value, index) => {
+    const columns = statsMetrics.map(({ label, value }, index) => {
       const x = 83 + index * 116;
       const count = value > 0 ? Math.max(1, Math.round(Math.log1p(value) * 6 / peak)) : 0;
       const blocks = Array.from({ length: count }, (_, block) =>
         square(x - 12, baseline - (block + 1) * 29, 24, s[Math.min(4, 2 + Math.floor(block / 2))],
           motion('drop', (index + block * 0.8) / 9))).join('');
       return blocks + group(text(fmt(value), x, baseline - count * 29 - 12, { size: 27, anchor: 'middle' }), 'fade', 0.97)
-        + text(copy.metrics[index], x, 350, { size: 19, color: secondary, anchor: 'middle' });
+        + text(label, x, 350, { size: 19, color: secondary, anchor: 'middle' });
     });
     return { content: heading(copy.stats) + sample(data.stats.sample, 594)
       + text(copy.statsScope, 37, 85, { size: 17, color: secondary })
