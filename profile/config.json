@@ -1,0 +1,87 @@
+{
+  "username": "BLazzeD21",
+  "name": "Alexandr Sekerin",
+  "pixelName": "BLAZZED",
+  "role": "Frontend software engineer building web apps and exploring full-stack and DevOps",
+  "location": "St. Petersburg, Russia",
+  "portrait": {
+    "source": "https://avatars.githubusercontent.com/u/48865829?v=4",
+    "crop": { "x": 0.0913, "y": 0.0913, "size": 0.5435 },
+    "outline": [[0.34,0.12],[0.44,0.046],[0.54,0.078],[0.607,0.14],[0.635,0.192],[0.713,0.223],[0.769,0.219],[0.809,0.248],[0.777,0.29],[0.825,0.36],[0.866,0.405],[0.906,0.48],[0.903,0.535],[0.847,0.593],[0.804,0.667],[0.77,0.79],[0.727,0.898],[0.76,1],[0.085,1],[0.116,0.944],[0.242,0.91],[0.282,0.829],[0.226,0.79],[0.157,0.785],[0.089,0.71],[0.047,0.601],[0.052,0.467],[0.088,0.35],[0.17,0.256]]
+  },
+  "about": [
+    { "date": "2026-12-16", "message": "chore(umte): merge a dependency update for UMTE Calendar" },
+    { "date": "2026-09-04", "message": "feat(umte): add webinar link change reports" },
+    { "date": "2026-08-14", "message": "chore(portfolio): bump blazzed.tech to v2.0.2" },
+    { "date": "2017", "message": "init: build my first website" }
+  ],
+  "stack": [
+    ["TypeScript", "typescript"], ["JavaScript", "javascript"], ["React", "react"], ["Next.js", "nextdotjs"],
+    ["Vite", "vite"], ["Redux", "redux"], ["Svelte", "svelte"], ["Sass", "sass"],
+    ["Node.js", "nodedotjs"], ["Express", "express"], ["PostgreSQL", "postgresql"], ["Redis", "redis"],
+    ["Docker", "docker"], ["Nginx", "nginx"], ["Git", "git"], ["Playwright", "playwright"]
+  ],
+  "projects": [
+    {
+      "name": "UMTE-Calendar", "url": "https://github.com/BLazzeD21/UMTE-Calendar",
+      "description": "Converts the UMTE timetable to an ICS calendar.",
+      "language": "TypeScript", "tags": ["ICS", "Node.js", "Playwright"]
+    },
+    {
+      "name": "blazzed.tech", "url": "https://github.com/BLazzeD21/blazzed.tech",
+      "description": "Personal portfolio built with Next.js and next-intl.",
+      "language": "TypeScript", "tags": ["Next.js", "next-intl", "CSS"]
+    },
+    {
+      "name": "Salewallet-backend", "url": "https://github.com/BLazzeD21/Salewallet-backend",
+      "description": "REST API for the SaleWallet cardholder app.",
+      "language": "TypeScript", "tags": ["Express", "PostgreSQL", "Sequelize"]
+    },
+    {
+      "name": "React-dodo-pizza", "url": "https://github.com/BLazzeD21/React-dodo-pizza",
+      "description": "Pizza delivery web app built with React and Redux Toolkit.",
+      "language": "TypeScript", "tags": ["React", "Redux Toolkit", "SCSS"]
+    }
+  ],
+  "links": [
+    ["Instagram", "https://www.instagram.com/sekerin21", "instagram"],
+    ["GitHub", "https://github.com/BLazzeD21", "github"],
+    ["LinkedIn", "https://www.linkedin.com/in/blazzed21/", "linkedin"],
+    ["Email", "mailto:sekerin.alexandr@gmail.com", "email"]
+  ],
+  "copy": {
+    "about": "git log --graph",
+    "head": "(HEAD -> main)",
+    "stack": "Toolbox",
+    "stats": "GitHub stats",
+    "statsScope": "Commits, PRs & issues · last year",
+    "repoScope": "Stars & repos · public repos owned",
+    "metrics": ["Commits", "PRs", "Issues", "Stars", "Repos"],
+    "languages": "Languages",
+    "languageScope": "By bytes · public non-fork repos owned",
+    "noLanguages": "No language data",
+    "other": "Other",
+    "streak": "Contribution calendar",
+    "streakScope": "Last year · GitHub-visible activity · UTC",
+    "contributions": "Contributions",
+    "current": "Current streak",
+    "longest": "Longest streak",
+    "days": "days",
+    "projects": "Selected projects",
+    "sample": "Sample data",
+    "push": "git push origin main",
+    "done": "Everything up-to-date"
+  },
+  "themes": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portrait": ["#7B141A", "#9A1D23", "#B92E34", "#D54E52", "#E77473", "#F29B94", "#F8B5AC"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portrait": ["#45181C", "#651E22", "#8E2429", "#B13136", "#DF4246", "#F96665", "#FF9A8D"]
+    }
+  }
+}

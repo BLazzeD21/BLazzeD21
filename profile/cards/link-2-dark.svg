@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="296" height="94" viewBox="0 0 296 94" role="img" aria-labelledby="title">
+<title id="title">GitHub</title>
+<defs><style><![CDATA[
+@font-face{font-family:JetBrains;src:url(data:font/woff2;base64,d09GMgABAAAAAAPMABAAAAAAB7QAAANxAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwATBEICoN8gygLFgABNgIkAygEIAWEKAcgDAcbMgbILgbsxuUiXFCECG5lOFaWjd6/fMbKePjeLr5zX89MzXR/0BEYAYgAh46gDMrAJRgr29o+mtNLR2BrXxaBPh9sQwUSbkJvysxO+PHfX+vtWoEnYJRgYuqaVIF/oI3x6LvD6/8y/8I9uRmaz4e/nN67jQfaWGJlGUdz6nG4tkVjAUUwxsA+JRRYmh14QIFow9gFLoFYoAkghLoQADdTketCQk2aUunArQqUoEUzXIpOebQV7xR4RixaUEbuKQlGVMfWHUSC2xVQiVhXqkmu8v1KWhb/qJKO48uAmeHxWM4VCZBosKzD2RkTALxoqn323/+f+ERh6QHUtf+P1C/9o4erkyYT2kCqzz95YIOwo7BpL5ao5kIblzIhRQuAQIKoxj/Ey6RlAAkZ2rgQaOPSaCBXlyTT0ET7EqaiiXal8umy0hIBgBAlzUEO2gB1nMVddADaABBCKomSEKJPE32z+9ataHz8+43s8O9XnPh85Idv8vgJ6dBFnXiwyKNw6NO3qBapyIpKnuVp1fEvNjCHvFpYVAw4PCQA7UG3q3sg+AOa5tE0FZo6Ekdhi0KeDlGFVTxSTO+Mct/4+EQdnrNnRzj0rJ3IrHWNDJKZlG8FPD8pQ9wjvZQUfEZVl9HZwHusZtTMF/+fh5JN9uoa3a+lYZ8Pk/yXn/Zd0GpMmltKCvpNq3/pCn6w48Zko5RuE3Xx5q9Rj1Pvs0ZiDLKItERDMH/1B30zavnqQzRhZrtZNJ6PzvfSpV/0hTGoVhFTg+zbkJE0Cl4VJaTLteSwAfMxoWDYQoCfskwBqZ8r1DRamCfvYT5IQ7Jn/ZlAGlkxv/n2Dyuaj/+3fpH9Cd98fP0VPP71h38d1jcNst9Rk0DwM+NpWYv4DgNQrEBeDoxMNNBFx7wJp9It4AeB3Dl1j6oJLLJMQuG4TFQaeNbPqS4M8q5Lmrmty4yltVfadVWd9LQ1A9jKgiZ6QVS5dmjO5e6L+50LqGSYomgHk4iIKhZDtCfrY4l4gp0S1k7KBiZSbFWpFCprf6rnaMfW0fI2xMXGxckZD09YSUp4PrRm4+1JsM2IGOKWqD5NpTnbnCCJuDhcGemUwDYwl9ywCZNLLDJ2a9LejkC10StomPML2dFshdjZ8UQ7gj2aDaGS2Vfo1372hNEFy7YyLiAUPhnlHrw8BQAA) format('woff2');unicode-range:U+47,U+48,U+62,U+69,U+74,U+75}
+
+text{font-family:JetBrains,monospace;font-weight:400}
+.pop,.drop,.flip,.trace,.fade,.pattern,.glint{animation-duration:12s;animation-iteration-count:infinite;animation-timing-function:ease-out;animation-delay:var(--offset,0s);transform-box:fill-box;transform-origin:center}
+.pop{animation-name:pop}.drop{animation-name:drop}.flip{animation-name:flip}
+.trace{animation-name:trace;transform-origin:center top}.fade{animation-name:fade}
+.pattern{animation-name:pattern;opacity:.34}
+.glint{animation-name:glint;opacity:0}
+@keyframes pop{0%,17%,100%{opacity:0;transform:scale(.38)}25%,91%{opacity:1;transform:scale(1)}97%{opacity:0;transform:scale(.38)}}
+@keyframes drop{0%,17%,100%{opacity:0;transform:translateY(-28px)}25%,91%{opacity:1;transform:translateY(0)}97%{opacity:0;transform:translateY(-8px)}}
+@keyframes flip{0%,17%,100%{opacity:0;transform:scaleX(.04)}26%,91%{opacity:1;transform:scaleX(1)}97%{opacity:0;transform:scaleX(.04)}}
+@keyframes trace{0%,17%,100%{transform:scaleY(0)}26%,91%{transform:scaleY(1)}97%{transform:scaleY(0)}}
+@keyframes fade{0%,17%,100%{opacity:0}25%,91%{opacity:1}97%{opacity:0}}
+@keyframes pattern{0%,21%{opacity:.80}34%,91%{opacity:.34}100%{opacity:.80}}
+@keyframes glint{0%,26%{opacity:0;transform:translateX(-150px)}30%{opacity:.55}46%{opacity:.55;transform:translateX(850px)}50%,100%{opacity:0;transform:translateX(850px)}}
+@media (prefers-reduced-motion:reduce){.pop,.drop,.flip,.trace,.fade,.pattern,.glint{animation:none}}
+
+]]></style></defs>
+<rect x="1" y="1" width="294" height="92" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<g class="flip" style="--offset:-1.28s"><rect x="19" y="21" width="52" height="52" rx="3" fill="#24100F"/><g transform="translate(30 32) scale(1.25)"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#FF5A5E"/></g></g><g class="fade" style="--offset:-0.58s"><text x="84" y="55" font-size="25" fill="#FBF3EC" text-anchor="start">GitHub</text></g><path d="M252 40h15v15m0-15-15 15" fill="none" stroke="#A98F8B" stroke-width="2"/>
+</svg>
